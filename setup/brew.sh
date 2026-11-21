@@ -61,6 +61,7 @@ brew install \
     xmlstarlet \
     zoxide
 
+brew alias cmd=command
 brew alias i=install
 
 # Add homebrew bash & fish to /etc/shells & use fish

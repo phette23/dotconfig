@@ -7,6 +7,7 @@ if [ ! "$(command -v brew)" ]; then
 fi
 
 brew tap homebrew/cask-versions
+brew tap 1password/tap
 
 bic () { brew install --cask "$1"; }
 
@@ -16,4 +17,3 @@ bic imageoptim
 bic iterm2
 bic slack
 bic visual-studio-code
-bic xquartz
