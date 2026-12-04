@@ -8,6 +8,7 @@ bagit
 biblio
 biblionumber
 bitnami
+Calisphere
 cardnumber
 Cardnumber
 cardnumbers
@@ -20,6 +21,7 @@ Dashlane
 domcontentloaded
 dotconfig
 edtf
+eins
 EQUELLA
 equellarc
 ezproxy
@@ -38,6 +40,7 @@ ISBD
 ISSN
 JDSS
 koha
+Lankershim
 libraryh3lp
 Lorde
 macbook
@@ -62,15 +65,19 @@ phette23
 Phetteplace
 Pipenv
 Postsecondary
+ProPublica
 pyproject
 pytest
 rabbitmq
 Ramaytush
 refid
 SCELC
+SCELCapalooza
+Sheetmarks
 sysprefs
 unceded
 unenroll
+upserts
 uwsgi
 venv
 virtualenv
